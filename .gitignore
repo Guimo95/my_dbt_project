@@ -219,3 +219,5 @@ __marimo__/
 
 # Ignore local VS Code configurations
 .vscode/
+node_modules/
+*.duckdb
