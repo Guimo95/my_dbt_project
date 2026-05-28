@@ -221,3 +221,6 @@ __marimo__/
 .vscode/
 node_modules/
 *.duckdb
+
+# Ignore logs
+logs/
